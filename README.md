@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey all, I'm BlueFalcon26
 
-<!--
-**BlueFalcon26/BlueFalcon26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer. Learning by breaking.
 
-Here are some ideas to get you started:
+> Learning, building, repeating. JavaScript & Node.js | skiing & drones
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Big on drones. Weekends are for side projects and long walks.
+
+**What do you work with?**
+C, Ruby, Java & Kotlin, Lua, Python & Django.
+
+**What are you interested in?**
+Mostly open source and automation.
+
+**What do you do?**
+I'm a programmer. Runs on caffeine and curiosity. Based in Graz Austria.
+
+_Cheers!_
